@@ -408,7 +408,7 @@ p {
   max-width: 58ch;
 }
 
-.about-body p:last-of-type {
+.about-body p:not(.lead-text) {
   color: var(--muted);
   max-width: 60ch;
 }
