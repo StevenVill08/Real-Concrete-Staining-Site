@@ -6,6 +6,32 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
+  var nav = document.getElementById("site-nav");
+  var navToggle = document.querySelector(".nav-toggle");
+
+  if (nav && navToggle) {
+    var closeNav = function () {
+      navToggle.setAttribute("aria-expanded", "false");
+    };
+
+    navToggle.hidden = false;
+    navToggle.addEventListener("click", function () {
+      var isOpen = navToggle.getAttribute("aria-expanded") === "true";
+      navToggle.setAttribute("aria-expanded", String(!isOpen));
+    });
+    nav.addEventListener("click", function (event) {
+      if (event.target.closest("a")) {
+        closeNav();
+      }
+    });
+    navToggle.closest("header").addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && navToggle.getAttribute("aria-expanded") === "true" && navToggle.offsetWidth) {
+        closeNav();
+        navToggle.focus();
+      }
+    });
+  }
+
   // Interactive before/after comparison slider + presets
   var ba = document.getElementById("ba");
   var presetButtons = document.querySelectorAll(".preset-btn");
@@ -95,7 +121,7 @@
         encodeURIComponent(summary.body);
 
       if (statusEl) {
-        statusEl.textContent = "Opening your email app with your project details...";
+        statusEl.textContent = "Opening an email draft. Send it from your email app when it’s ready.";
       }
       window.location.href = mailto;
     });

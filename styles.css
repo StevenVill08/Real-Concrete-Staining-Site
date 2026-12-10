@@ -32,6 +32,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
 }
 
 body {
@@ -117,6 +118,7 @@ p {
 }
 
 .header-inner {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -154,12 +156,54 @@ p {
 }
 
 .site-nav {
-  display: none;
+  display: flex;
   align-items: center;
   gap: 1.5rem;
   font-size: 0.94rem;
   font-weight: 500;
   color: rgba(255, 255, 255, 0.82);
+}
+
+.nav-toggle {
+  padding: 0.45rem 0.65rem;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 899px) {
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .site-nav {
+    order: 1;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+  }
+
+  .nav-toggle:not([hidden]) + .site-nav {
+    position: absolute;
+    top: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.5rem;
+    border-radius: var(--radius-sm);
+    background: var(--basalt);
+  }
+
+  .nav-toggle[aria-expanded="false"]:not([hidden]) + .site-nav {
+    display: none;
+  }
+
+  .site-nav a {
+    padding: 0.5rem;
+  }
 }
 
 .site-nav a {
@@ -1033,8 +1077,8 @@ p {
 }
 
 @media (min-width: 900px) {
-  .site-nav {
-    display: inline-flex;
+  .nav-toggle {
+    display: none;
   }
 
   .about-grid {
