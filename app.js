@@ -115,7 +115,7 @@
       e.preventDefault();
       var summary = buildSummary();
       var mailto =
-        "mailto:contact@realconcretestaining.com?subject=" +
+        "mailto:contact@real-concrete-staining.com?subject=" +
         encodeURIComponent(summary.subject) +
         "&body=" +
         encodeURIComponent(summary.body);
