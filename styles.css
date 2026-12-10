@@ -434,6 +434,102 @@ p {
   color: var(--muted);
 }
 
+.flooring-cost-grid {
+  display: grid;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
+}
+
+.flooring-cost-copy h2 {
+  margin-bottom: 1.25rem;
+}
+
+.flooring-cost-copy p:not(.kicker) {
+  color: var(--muted);
+  max-width: 53ch;
+}
+
+.flooring-cost-copy .btn {
+  margin-top: 0.5rem;
+}
+
+.flooring-chart {
+  margin: 0;
+  min-width: 0;
+  padding: clamp(1rem, 3.5vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--white);
+}
+
+.flooring-chart figcaption p,
+.flooring-chart-note {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.flooring-ranges {
+  display: grid;
+  gap: 0.9rem;
+  margin: 1.4rem 0 0.35rem;
+  padding: 0;
+  list-style: none;
+}
+
+.flooring-range-label,
+.flooring-range-axis {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.flooring-range-label {
+  font-size: 0.9rem;
+}
+
+.flooring-range-track {
+  position: relative;
+  height: 0.55rem;
+  margin-top: 0.3rem;
+  border-radius: 999px;
+  background: var(--stone);
+}
+
+.flooring-range-track span {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: var(--range-start);
+  width: var(--range-width);
+  border-radius: inherit;
+  background: var(--verdigris);
+}
+
+.flooring-range-featured .flooring-range-label {
+  color: var(--rust);
+}
+
+.flooring-range-featured .flooring-range-track span {
+  background: var(--rust);
+}
+
+.flooring-range-axis {
+  color: var(--muted);
+  font-size: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.flooring-chart-sources {
+  font-size: 0.8rem;
+}
+
+@media (min-width: 900px) {
+  .flooring-cost-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 /* About / Why Acid Stain */
 .about {
   background: var(--stone);
