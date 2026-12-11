@@ -881,15 +881,23 @@ p {
 
 .contact-grid {
   display: grid;
-  gap: 2.5rem;
-  align-items: start;
+  gap: 1.5rem;
 }
 
 .contact-logo {
-  width: 176px;
+  justify-self: center;
+  width: min(100%, 340px);
   height: auto;
-  margin-bottom: 1.25rem;
   filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.55));
+}
+
+.contact-info,
+.quote-card {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border-radius: var(--radius-lg);
+  background: var(--basalt-soft);
+  border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .contact-info h2 {
@@ -913,7 +921,7 @@ p {
   gap: 0.2rem;
   padding: 1rem 1.2rem;
   border-radius: var(--radius-md);
-  background: var(--basalt-soft);
+  background: #141615;
   border: 1px solid rgba(255, 255, 255, 0.12);
   text-decoration: none;
   transition: border-color 0.18s ease, background 0.18s ease;
@@ -947,13 +955,6 @@ p {
 
 .service-footprint strong {
   color: var(--white);
-}
-
-.quote-card {
-  padding: 1.75rem;
-  border-radius: var(--radius-lg);
-  background: var(--basalt-soft);
-  border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .quote-card h3 {
@@ -1027,33 +1028,17 @@ p {
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.footer-inner {
-  display: grid;
-  align-items: end;
-  gap: 1.25rem;
-}
-
 .footer-copy {
   display: grid;
   gap: 0.35rem;
 }
 
-.footer-logo {
-  justify-self: end;
-  width: clamp(10rem, 28vw, 16rem);
-  height: auto;
-}
-
-.footer-inner p {
+.footer-copy p {
   margin: 0;
 }
 
 /* Responsive Breakpoints */
 @media (min-width: 640px) {
-  .footer-inner {
-    grid-template-columns: 1fr auto;
-  }
-
   .hero-metrics {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -1085,8 +1070,12 @@ p {
   }
 
   .contact-grid {
-    grid-template-columns: 0.95fr 1.05fr;
-    gap: 3.5rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(1.5rem, 4vw, 3.5rem);
+  }
+
+  .contact-logo {
+    grid-column: 2;
   }
 }
 
