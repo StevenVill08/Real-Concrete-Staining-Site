@@ -900,13 +900,17 @@ p {
   border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
+.contact-heading {
+  text-align: center;
+}
+
 .contact-heading h2 {
   margin-bottom: 0.75rem;
 }
 
 .contact-lead {
   color: #d6d3cb;
-  margin: 0;
+  margin: 0 auto;
   max-width: 65ch;
 }
 
@@ -1075,13 +1079,9 @@ p {
     column-gap: clamp(1.5rem, 4vw, 3.5rem);
   }
 
-  .contact-heading {
-    grid-column: 1 / -1;
-  }
-
+  .contact-heading,
   .contact-logo {
-    grid-column: 2;
-    justify-self: end;
+    grid-column: 1 / -1;
   }
 }
 
