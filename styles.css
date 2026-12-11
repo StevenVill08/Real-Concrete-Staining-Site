@@ -813,14 +813,6 @@ p {
   border-color: rgba(155, 70, 34, 0.35);
 }
 
-.service-num {
-  font-family: var(--head);
-  font-size: 0.88rem;
-  font-weight: 800;
-  color: var(--rust);
-  letter-spacing: 0.06em;
-}
-
 .inline-link {
   margin-top: auto;
   padding-top: 0.4rem;
