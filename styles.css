@@ -330,7 +330,7 @@ p {
   overflow: hidden;
   background: var(--basalt);
   color: var(--white);
-  padding-block: clamp(3rem, 7vw, 5.5rem);
+  padding-block: clamp(2rem, 5vw, 4rem);
 }
 
 .hero-backdrop {
@@ -355,10 +355,19 @@ p {
 .hero-grid {
   position: relative;
   z-index: 1;
+  display: grid;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
 }
 
 .hero-copy {
-  max-width: 52rem;
+  text-align: center;
+}
+
+.hero-logo {
+  justify-self: center;
+  width: min(100%, clamp(235px, 33vw, 360px));
+  height: auto;
+  filter: drop-shadow(0 14px 26px rgba(0, 0, 0, 0.45));
 }
 
 .eyebrow {
@@ -376,14 +385,14 @@ p {
 }
 
 .hero h1 {
-  font-size: clamp(2.5rem, 6vw, 4.75rem);
+  font-size: clamp(2.5rem, 5vw, 4.25rem);
   font-weight: 800;
-  max-width: 15ch;
+  text-wrap: balance;
 }
 
 .hero-lead {
-  margin-top: 1.25rem;
-  max-width: 54ch;
+  margin: 1.25rem auto 0;
+  max-width: 65ch;
   font-size: 1.15rem;
   color: #dcd9d2;
 }
@@ -391,6 +400,7 @@ p {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.85rem;
   margin-top: 1.85rem;
 }
@@ -399,7 +409,7 @@ p {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.25rem;
-  margin: 2.5rem 0 0;
+  margin: 0;
   padding-top: 1.6rem;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
