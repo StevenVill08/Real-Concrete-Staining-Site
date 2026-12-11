@@ -1028,23 +1028,20 @@ p {
 }
 
 .footer-inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.9rem;
+  display: grid;
+  align-items: end;
+  gap: 1.25rem;
 }
 
-.footer-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
+.footer-copy {
+  display: grid;
+  gap: 0.35rem;
 }
 
 .footer-logo {
-  height: 36px;
-  width: auto;
-  flex: none;
+  justify-self: end;
+  width: clamp(10rem, 28vw, 16rem);
+  height: auto;
 }
 
 .footer-inner p {
@@ -1053,6 +1050,10 @@ p {
 
 /* Responsive Breakpoints */
 @media (min-width: 640px) {
+  .footer-inner {
+    grid-template-columns: 1fr auto;
+  }
+
   .hero-metrics {
     grid-template-columns: repeat(3, 1fr);
   }
