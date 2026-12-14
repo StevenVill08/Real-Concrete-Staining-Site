@@ -48,7 +48,7 @@
           option.setAttribute("aria-pressed", String(option === button));
         });
         after.style.filter = "url(#tone-" + button.dataset.stain + ")";
-        after.alt = button.textContent + " stain simulation on sealed concrete";
+        after.alt = button.textContent + " color simulation on sealed concrete";
         label.textContent = button.textContent;
         if (Number(range.value) > 90) setPosition(50);
       });
@@ -68,7 +68,7 @@
       ba.style.setProperty("--pos", clamped + "%");
       ba.querySelector(".tag-left").hidden = clamped < 30;
       label.hidden = clamped > 65;
-      range.setAttribute("aria-valuetext", clamped + "% bare, " + (100 - clamped) + "% stained");
+      range.setAttribute("aria-valuetext", clamped + "% bare, " + (100 - clamped) + "% color preview");
       syncPresets(clamped);
     };
 
