@@ -600,10 +600,10 @@ p {
   }
 }
 
-.sw-coffee-brown { --dark: #3f322b; --tone: #4c3c33; --light: #59483e; }
-.sw-malayan-buff { --dark: #a06f34; --tone: #ad7b40; --light: #b8884f; }
-.sw-cola { --dark: #593614; --tone: #64401e; --light: #6e4a2a; }
-.sw-avocado { --dark: #6f693e; --tone: #7d7853; --light: #888460; }
+.sw-espresso-bean { --dark: #2b1a11; --tone: #362116; --light: #422b1f; }
+.sw-hazelnut { --dark: #623519; --tone: #79421f; --light: #8c4f29; }
+.sw-montana-wheat { --dark: #ab7f1b; --tone: #d49d22; --light: #f0b32c; }
+.sw-evergreen { --dark: #363711; --tone: #434516; --light: #50521f; }
 
 /* Before / After Comparison */
 .compare {

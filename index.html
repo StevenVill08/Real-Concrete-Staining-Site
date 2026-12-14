@@ -22,9 +22,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Brimontana-wheatge+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=3e15761aee7a">
+  <link rel="stylesheet" href="styles.css?v=70d108ccca9a">
 
   <script type="application/ld+json">
   {
@@ -120,10 +120,10 @@
           <h2 id="about-title">Concrete doesn’t have to look plain.</h2>
 
           <ul class="swatch-strip" aria-label="Stain colors">
-            <li class="swatch sw-coffee-brown">Coffee Brown</li>
-            <li class="swatch sw-malayan-buff">Malayan Buff</li>
-            <li class="swatch sw-cola">Cola</li>
-            <li class="swatch sw-avocado">Avocado</li>
+            <li class="swatch sw-espresso-bean">Espresso Bean</li>
+            <li class="swatch sw-hazelnut">Hazelnut</li>
+            <li class="swatch sw-montana-wheat">Montana Wheat</li>
+            <li class="swatch sw-evergreen">Evergreen</li>
           </ul>
           <p class="swatch-note">Use these colors as a guide. Each slab takes stain differently, so the final shade and pattern will vary.</p>
         </div>
@@ -150,10 +150,10 @@
           <h2 id="compare-title">Try a color on this floor</h2>
           <p>Pick a shade and slide the divider to see how color changes the look of bare concrete.</p>
           <div class="finish-picker" role="group" aria-label="Choose a color to preview">
-            <button type="button" class="finish sw-coffee-brown" data-stain="coffee-brown" aria-pressed="true">Coffee Brown</button>
-            <button type="button" class="finish sw-malayan-buff" data-stain="malayan-buff" aria-pressed="false">Malayan Buff</button>
-            <button type="button" class="finish sw-cola" data-stain="cola" aria-pressed="false">Cola</button>
-            <button type="button" class="finish sw-avocado" data-stain="avocado" aria-pressed="false">Avocado</button>
+            <button type="button" class="finish sw-espresso-bean" data-stain="espresso-bean" aria-pressed="true">Espresso Bean</button>
+            <button type="button" class="finish sw-hazelnut" data-stain="hazelnut" aria-pressed="false">Hazelnut</button>
+            <button type="button" class="finish sw-montana-wheat" data-stain="montana-wheat" aria-pressed="false">Montana Wheat</button>
+            <button type="button" class="finish sw-evergreen" data-stain="evergreen" aria-pressed="false">Evergreen</button>
           </div>
           <p class="finish-note" id="finish-note">We’ve simulated these colors on a photo from one of our jobs. The final shade and pattern depend on your concrete and the finish you choose.</p>
         </div>
@@ -161,45 +161,45 @@
         <div class="compare-stage">
           <svg width="0" height="0" aria-hidden="true" style="position:absolute">
             <defs>
-              <filter id="tone-coffee-brown" color-interpolation-filters="sRGB">
+              <filter id="tone-espresso-bean" color-interpolation-filters="sRGB">
                 <feColorMatrix type="saturate" values="0"/>
                 <feComponentTransfer>
-                  <feFuncR type="table" tableValues="0.063 0.129 0.251 0.392 0.576 1.0"/>
-                  <feFuncG type="table" tableValues="0.051 0.094 0.192 0.302 0.475 1.0"/>
-                  <feFuncB type="table" tableValues="0.043 0.067 0.149 0.251 0.42 1.0"/>
+                  <feFuncR type="table" tableValues="0.0339 0.0974 0.1694 0.3212 0.5192 1.0"/>
+                  <feFuncG type="table" tableValues="0.0207 0.0595 0.1035 0.2429 0.4689 1.0"/>
+                  <feFuncB type="table" tableValues="0.0138 0.0397 0.069 0.202 0.4426 1.0"/>
                 </feComponentTransfer>
               </filter>
-              <filter id="tone-malayan-buff" color-interpolation-filters="sRGB">
+              <filter id="tone-hazelnut" color-interpolation-filters="sRGB">
                 <feColorMatrix type="saturate" values="0"/>
                 <feComponentTransfer>
-                  <feFuncR type="table" tableValues="0.141 0.38 0.612 0.769 0.875 1.0"/>
-                  <feFuncG type="table" tableValues="0.078 0.251 0.404 0.584 0.749 1.0"/>
-                  <feFuncB type="table" tableValues="0.027 0.122 0.18 0.349 0.569 1.0"/>
+                  <feFuncR type="table" tableValues="0.0759 0.2183 0.3796 0.5708 0.6795 1.0"/>
+                  <feFuncG type="table" tableValues="0.0414 0.1191 0.2071 0.3659 0.5479 1.0"/>
+                  <feFuncB type="table" tableValues="0.0195 0.0559 0.0973 0.2355 0.4642 1.0"/>
                 </feComponentTransfer>
               </filter>
-              <filter id="tone-cola" color-interpolation-filters="sRGB">
+              <filter id="tone-montana-wheat" color-interpolation-filters="sRGB">
                 <feColorMatrix type="saturate" values="0"/>
                 <feComponentTransfer>
-                  <feFuncR type="table" tableValues="0.094 0.22 0.349 0.533 0.718 1.0"/>
-                  <feFuncG type="table" tableValues="0.047 0.102 0.184 0.302 0.478 1.0"/>
-                  <feFuncB type="table" tableValues="0.024 0.043 0.063 0.133 0.282 1.0"/>
+                  <feFuncR type="table" tableValues="0.133 0.3824 0.6651 0.9098 0.8971 1.0"/>
+                  <feFuncG type="table" tableValues="0.0985 0.2832 0.4925 0.7049 0.7656 1.0"/>
+                  <feFuncB type="table" tableValues="0.0213 0.0613 0.1067 0.2467 0.4713 1.0"/>
                 </feComponentTransfer>
               </filter>
-              <filter id="tone-avocado" color-interpolation-filters="sRGB">
+              <filter id="tone-evergreen" color-interpolation-filters="sRGB">
                 <feColorMatrix type="saturate" values="0"/>
                 <feComponentTransfer>
-                  <feFuncR type="table" tableValues="0.071 0.208 0.408 0.576 0.733 1.0"/>
-                  <feFuncG type="table" tableValues="0.078 0.212 0.392 0.561 0.725 1.0"/>
-                  <feFuncB type="table" tableValues="0.031 0.086 0.22 0.408 0.604 1.0"/>
+                  <feFuncR type="table" tableValues="0.042 0.1209 0.2102 0.3696 0.5503 1.0"/>
+                  <feFuncG type="table" tableValues="0.0433 0.1245 0.2165 0.3771 0.5551 1.0"/>
+                  <feFuncB type="table" tableValues="0.0138 0.0397 0.069 0.202 0.4426 1.0"/>
                 </feComponentTransfer>
               </filter>
             </defs>
           </svg>
           <div class="ba" id="ba" style="--pos: 50%">
             <img
-              class="after" style="filter: url(#tone-coffee-brown)"
+              class="after" style="filter: url(#tone-espresso-bean)"
               src="images/after-acid-stained-concrete.jpg"
-              alt="Coffee Brown color simulation on sealed concrete"
+              alt="Espresso Bean color simulation on sealed concrete"
               width="768"
               height="1024"
               loading="lazy"
@@ -213,7 +213,7 @@
               loading="lazy"
             >
             <span class="tag tag-left">Bare floor</span>
-            <span class="tag tag-right" aria-live="polite">Coffee Brown</span>
+            <span class="tag tag-right" aria-live="polite">Espresso Bean</span>
             <div class="bar" aria-hidden="true"></div>
             <div class="knob" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
