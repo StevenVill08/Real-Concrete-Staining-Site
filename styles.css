@@ -546,7 +546,7 @@ p {
 
 .swatch-strip {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem 0.65rem;
   margin: 1.6rem 0 1rem;
   padding: 0;
@@ -598,16 +598,10 @@ p {
   }
 }
 
-.sw-desert-amber { --dark: #aa751f; --tone: #b7862a; --light: #c59437; }
-.sw-malayan-buff { --dark: #a06f34; --tone: #ad7b40; --light: #b8884f; }
-.sw-shifting-sand { --dark: #76633c; --tone: #846f45; --light: #917c4e; }
-.sw-english-red { --dark: #914711; --tone: #a35a26; --light: #b57661; }
-.sw-cola { --dark: #593614; --tone: #64401e; --light: #6e4a2a; }
 .sw-coffee-brown { --dark: #3f322b; --tone: #4c3c33; --light: #59483e; }
-.sw-black { --dark: #39352d; --tone: #3f3b34; --light: #454138; }
+.sw-malayan-buff { --dark: #a06f34; --tone: #ad7b40; --light: #b8884f; }
+.sw-cola { --dark: #593614; --tone: #64401e; --light: #6e4a2a; }
 .sw-avocado { --dark: #6f693e; --tone: #7d7853; --light: #888460; }
-.sw-seagrass { --dark: #6d6a55; --tone: #7b7960; --light: #868569; }
-.sw-azure-blue { --dark: #6d7b76; --tone: #7a8682; --light: #85908d; }
 
 /* Before / After Comparison */
 .compare {
