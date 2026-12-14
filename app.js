@@ -39,6 +39,21 @@
   if (ba) {
     var range = ba.querySelector('input[type="range"]');
 
+    var finishes = document.querySelectorAll(".finish");
+    var after = ba.querySelector(".after");
+    var label = ba.querySelector(".tag-right");
+    finishes.forEach(function (button) {
+      button.addEventListener("click", function () {
+        finishes.forEach(function (option) {
+          option.setAttribute("aria-pressed", String(option === button));
+        });
+        after.style.filter = "url(#tone-" + button.dataset.stain + ")";
+        after.alt = button.textContent + " stain simulation on sealed concrete";
+        label.textContent = button.textContent;
+        if (Number(range.value) > 90) setPosition(50);
+      });
+    });
+
     var syncPresets = function (value) {
       var num = Math.round(Number(value));
       presetButtons.forEach(function (btn) {
@@ -51,6 +66,9 @@
       var clamped = Math.max(0, Math.min(100, Number(value)));
       range.value = String(clamped);
       ba.style.setProperty("--pos", clamped + "%");
+      ba.querySelector(".tag-left").hidden = clamped < 30;
+      label.hidden = clamped > 65;
+      range.setAttribute("aria-valuetext", clamped + "% bare, " + (100 - clamped) + "% stained");
       syncPresets(clamped);
     };
 

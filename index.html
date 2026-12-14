@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=ec458c82d1fd">
+  <link rel="stylesheet" href="styles.css?v=6fa372f921d2">
 
   <script type="application/ld+json">
   {
@@ -147,32 +147,59 @@
       <div class="wrap compare-grid">
         <div class="compare-copy">
           <p class="kicker kicker-light">Real Job Transformation</p>
-          <h2 id="compare-title">See the difference on real concrete</h2>
-          <p>
-            Drag the divider across the slab to compare bare, weathered gray concrete against an acid-stained and sealed finish.
-          </p>
-          <p>
-            Because the stain reacts with the unique chemistry of your slab, no two floors ever turn out identical—and that one-of-a-kind character is the whole point.
-          </p>
-
-          <div class="preset-controls" role="group" aria-label="Quick comparison presets">
-            <button type="button" class="preset-btn" data-pos="100">Plain Concrete</button>
-            <button type="button" class="preset-btn is-active" data-pos="50">50 / 50 Split</button>
-            <button type="button" class="preset-btn" data-pos="0">Stained &amp; Sealed</button>
+          <h2 id="compare-title">Try a stain on this floor</h2>
+          <p>Choose a color, then drag the divider to compare the bare concrete with a stained and sealed finish.</p>
+          <div class="finish-picker" role="group" aria-label="Choose a stain color">
+            <button type="button" class="finish sw-coffee-brown" data-stain="coffee-brown" aria-pressed="true">Coffee Brown</button>
+            <button type="button" class="finish sw-malayan-buff" data-stain="malayan-buff" aria-pressed="false">Malayan Buff</button>
+            <button type="button" class="finish sw-cola" data-stain="cola" aria-pressed="false">Cola</button>
+            <button type="button" class="finish sw-avocado" data-stain="avocado" aria-pressed="false">Avocado</button>
           </div>
-
-          <ul class="compare-notes">
-            <li><strong>Before:</strong> Plain gray slab with light rust blotches and dull, porous texture.</li>
-            <li><strong>After:</strong> Layered amber and chestnut reaction locked beneath a durable glossy sealer.</li>
-          </ul>
+          <p class="finish-note" id="finish-note">These colors are simulated on a photo from one of our jobs. Your concrete will develop its own shade and pattern.</p>
         </div>
 
         <div class="compare-stage">
+          <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+            <defs>
+              <filter id="tone-coffee-brown" color-interpolation-filters="sRGB">
+                <feColorMatrix type="saturate" values="0"/>
+                <feComponentTransfer>
+                  <feFuncR type="table" tableValues="0.063 0.129 0.251 0.392 0.576 1.0"/>
+                  <feFuncG type="table" tableValues="0.051 0.094 0.192 0.302 0.475 1.0"/>
+                  <feFuncB type="table" tableValues="0.043 0.067 0.149 0.251 0.42 1.0"/>
+                </feComponentTransfer>
+              </filter>
+              <filter id="tone-malayan-buff" color-interpolation-filters="sRGB">
+                <feColorMatrix type="saturate" values="0"/>
+                <feComponentTransfer>
+                  <feFuncR type="table" tableValues="0.141 0.38 0.612 0.769 0.875 1.0"/>
+                  <feFuncG type="table" tableValues="0.078 0.251 0.404 0.584 0.749 1.0"/>
+                  <feFuncB type="table" tableValues="0.027 0.122 0.18 0.349 0.569 1.0"/>
+                </feComponentTransfer>
+              </filter>
+              <filter id="tone-cola" color-interpolation-filters="sRGB">
+                <feColorMatrix type="saturate" values="0"/>
+                <feComponentTransfer>
+                  <feFuncR type="table" tableValues="0.094 0.22 0.349 0.533 0.718 1.0"/>
+                  <feFuncG type="table" tableValues="0.047 0.102 0.184 0.302 0.478 1.0"/>
+                  <feFuncB type="table" tableValues="0.024 0.043 0.063 0.133 0.282 1.0"/>
+                </feComponentTransfer>
+              </filter>
+              <filter id="tone-avocado" color-interpolation-filters="sRGB">
+                <feColorMatrix type="saturate" values="0"/>
+                <feComponentTransfer>
+                  <feFuncR type="table" tableValues="0.071 0.208 0.408 0.576 0.733 1.0"/>
+                  <feFuncG type="table" tableValues="0.078 0.212 0.392 0.561 0.725 1.0"/>
+                  <feFuncB type="table" tableValues="0.031 0.086 0.22 0.408 0.604 1.0"/>
+                </feComponentTransfer>
+              </filter>
+            </defs>
+          </svg>
           <div class="ba" id="ba" style="--pos: 50%">
             <img
-              class="after"
+              class="after" style="filter: url(#tone-coffee-brown)"
               src="images/after-acid-stained-concrete.jpg"
-              alt="Acid-stained and sealed concrete with swirling amber, brown, and rust tones and a glossy finish"
+              alt="Coffee Brown stain simulation on sealed concrete"
               width="768"
               height="1024"
               loading="lazy"
@@ -185,8 +212,8 @@
               height="1024"
               loading="lazy"
             >
-            <span class="tag tag-left">Before</span>
-            <span class="tag tag-right">After</span>
+            <span class="tag tag-left">Bare floor</span>
+            <span class="tag tag-right" aria-live="polite">Coffee Brown</span>
             <div class="bar" aria-hidden="true"></div>
             <div class="knob" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -202,7 +229,11 @@
               aria-label="Before and after concrete slider. Move left to reveal stained concrete, right to reveal plain concrete."
             >
           </div>
-          <p class="compare-hint">Drag, swipe, or use Left / Right arrow keys</p>
+          <div class="preset-controls" role="group" aria-label="Quick comparison presets">
+            <button type="button" class="preset-btn" data-pos="100">Bare floor</button>
+            <button type="button" class="preset-btn is-active" data-pos="50">50 / 50</button>
+            <button type="button" class="preset-btn" data-pos="0">Stained floor</button>
+          </div>
         </div>
       </div>
     </section>
@@ -420,6 +451,6 @@
     </div>
   </footer>
 
-  <script src="app.js" defer></script>
+  <script src="app.js?v=8ae51e73c848" defer></script>
 </body>
 </html>
