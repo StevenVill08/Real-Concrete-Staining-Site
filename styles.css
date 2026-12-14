@@ -875,7 +875,7 @@ p {
 
 /* Contact & Quote Builder */
 .contact {
-  background: var(--basalt);
+  background: #000;
   color: var(--white);
 }
 
