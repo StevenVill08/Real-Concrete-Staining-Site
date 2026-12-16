@@ -1174,7 +1174,7 @@ p {
 :is(.btn-ghost, .btn-ghost-light, .btn-outline-dark, .header-phone),
 :is(.btn-ghost, .btn-ghost-light, .btn-outline-dark, .header-phone):hover {
   background: linear-gradient(110deg, #2e160bbd, #51291270, #271309cc),
-    url("images/logo-silver.png") 52% 77% / 1000% auto no-repeat #472512;
+    url("images/real-logo.webp") 52% 77% / 1000% auto no-repeat #472512;
   color: white;
   text-shadow: 0 1px 3px #160c07;
   box-shadow: inset 0 0 0 1px #210e0899, 0 2px 6px #0003;
@@ -1188,4 +1188,9 @@ p {
 .preset-controls .preset-btn.is-active {
   box-shadow: inset 0 0 0 2px #393838, 0 0 0 1px #fff;
   font-weight: 800;
+}
+
+@media (min-width: 900px) and (max-width: 980px) {
+  .site-nav { gap: 0.8rem; }
+  .header-inner { gap: 0.625rem; }
 }
